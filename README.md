@@ -1,8 +1,13 @@
 Bilibili_Downloads_Audio_Renaming
+
 b站音频重命名
+
 自用
+
 B站下载下来的视频默认是分流成audio.m4s跟video.m4s，如果只是下下来当CD听的话，懒得用格式工厂什么的转换，直接用这个软件就可以一键批量提取audio.m4s并重命名为缓存的视频源的标题。存储到外部目录。
+
 B站默认缓存目录
+
 /storage/emulated/0/Android/data/tv.danmaku.bili/download/
 
 安卓13以上无法访问目录的话，请把手动download文件夹内的内容复制到外部目录进行转换。
