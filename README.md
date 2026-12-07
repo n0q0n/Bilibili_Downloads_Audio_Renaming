@@ -16,5 +16,5 @@ B站默认缓存目录
 
 <img width="1200" height="2664" alt="0b411edc2edfe71a1184f8453cd3dedc" src="https://github.com/user-attachments/assets/44c7ebdd-70ce-49c5-be2b-ed26bb95556c" />
 
+<img width="1200" height="2664" alt="44cb0e979dc079c9143f7c4eced7a269" src="https://github.com/user-attachments/assets/153b5f1b-e33f-42d1-b3e9-aecfd70ad2fd" />
 
-![Uploading 44cb0e979dc079c9143f7c4eced7a269.jpeg…]()
